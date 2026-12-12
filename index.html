@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Horizons — servidores de Minecraft com mods, sem dor de cabeça</title>
+<meta name="description" content="Launcher de código aberto que cria servidores de Minecraft Java com NeoForge, Fabric, Forge e Paper em um clique. Java automático, mods de cliente filtrados e console ao vivo.">
+<meta property="og:title" content="New Horizons">
+<meta property="og:description" content="Crie servidores de Minecraft com NeoForge, Fabric, Forge e Paper em um clique.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%235fbf7a'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span> New Horizons</a>
+  <nav>
+    <a href="#motores">Motores</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#como">Como funciona</a>
+    <a class="nav-cta" href="#download">Baixar</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="tag">Código aberto · LGPL v3 · não oficial</p>
+      <h1>Servidores de Minecraft<br><em>com mods</em>, em um clique.</h1>
+      <p class="lead">
+        O New Horizons é um launcher de desktop que cria e gerencia servidores de
+        Minecraft Java com NeoForge, Fabric, Forge e Paper. Ele baixa o Java certo,
+        instala o modloader, tira os mods que só funcionam no cliente e mostra o
+        console ao vivo. Sem terminal, sem tutorial de fórum.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#download">Baixar o launcher</a>
+        <a class="btn ghost" href="#motores">Ver os motores</a>
+      </div>
+      <p class="fine">Grátis e de código aberto. Feito em cima do projeto Horizon, em Rust.</p>
+    </div>
+    <div class="hero-art">
+      <img src="assets/hero.jpg" alt="Paisagem em pixel art: colinas, árvores e um sol nascendo no horizonte" width="760" height="507">
+    </div>
+  </section>
+
+  <section id="motores" class="section">
+    <h2>Quatro motores, uma tela.</h2>
+    <p class="section-sub">Escolhe o tipo de servidor e o resto o app resolve.</p>
+    <div class="grid engines">
+      <article class="card"><h3>NeoForge</h3><p>Modpacks modernos. Instalador oficial baixado e rodado sozinho, com memória configurável.</p></article>
+      <article class="card"><h3>Fabric</h3><p>Leve e rápido. Versões puxadas da API oficial do Fabric, sem digitar nada.</p></article>
+      <article class="card"><h3>Forge</h3><p>Para os modpacks clássicos que ainda rodam em Forge.</p></article>
+      <article class="card"><h3>Paper</h3><p>Servidor de plugins, sem mods. Bom para sobrevivência com amigos e plugins de proteção.</p></article>
+    </div>
+  </section>
+
+  <section id="recursos" class="section">
+    <h2>O que ele faz por você.</h2>
+    <p class="section-sub">O trabalho chato de configurar servidor moddado, automatizado.</p>
+    <div class="grid features">
+      <article class="card"><h3>Java automático</h3><p>Descobre qual versão do Java o Minecraft pede e baixa um runtime portátil da Adoptium. Nada de instalar JDK na mão.</p></article>
+      <article class="card"><h3>Mods de cliente fora</h3><p>Lê os metadados de cada mod e não manda pro servidor o que é só visual: Sodium, Iris, Essential e parecidos. Mostra no log o que ficou de fora e por quê.</p></article>
+      <article class="card"><h3>Console de verdade</h3><p>Log em tempo real, comandos por stdin, parar com <code>stop</code> esperando o mundo salvar, e reiniciar com um clique.</p></article>
+      <article class="card"><h3>Amigos de fora</h3><p>Rede exposta pelo Tailscale na porta 25565, sem abrir porta no roteador.</p></article>
+      <article class="card"><h3>Memória do seu jeito</h3><p>Define o <code>-Xmx</code> na criação e o app grava o <code>user_jvm_args.txt</code> certo pra você.</p></article>
+      <article class="card"><h3>Horizon nativo também</h3><p>O motor em Rust do Horizon continua lá: servidor sem Java, com painel web e backups.</p></article>
+    </div>
+  </section>
+
+  <section id="como" class="section">
+    <h2>Três passos.</h2>
+    <ol class="steps">
+      <li><strong>Escolhe o motor</strong><span>NeoForge, Fabric, Forge, Paper ou Horizon nativo.</span></li>
+      <li><strong>Clica em criar</strong><span>O app baixa o Java, instala o modloader e escreve a EULA.</span></li>
+      <li><strong>Start</strong><span>O console abre. Convida os amigos e joga.</span></li>
+    </ol>
+  </section>
+
+  <section id="download" class="section download">
+    <h2>Baixar</h2>
+    <p class="section-sub">Builds para Linux, Windows e macOS. A primeira versão sai em breve — o código está no GitHub.</p>
+    <div class="download-row">
+      <a class="btn primary" data-platform="linux" href="https://github.com/zinvoid/newhorizons-site#download">Linux (tar.gz)</a>
+      <a class="btn primary" data-platform="windows" href="https://github.com/zinvoid/newhorizons-site#download">Windows (exe)</a>
+      <a class="btn primary" data-platform="macos" href="https://github.com/zinvoid/newhorizons-site#download">macOS (dmg)</a>
+    </div>
+    <p class="fine">Precisa da sua própria cópia do Minecraft Java Edition. O New Horizons não inclui código, assets nem dados da Mojang.</p>
+  </section>
+</main>
+
+<footer>
+  <p><strong>New Horizons</strong> — não é um produto oficial do Minecraft. Não é aprovado nem associado à Mojang ou à Microsoft. Minecraft é marca da Mojang Synergies AB.</p>
+  <p>Construído em cima do <a href="https://github.com/horizon-rust/horizon">Horizon</a> (MIT e GNU LGPL v3 ou posterior). O código deste app também é aberto sob a LGPL v3 ou posterior.</p>
+  <p class="fine">Feito por Miguel Paiva · <a href="https://github.com/zinvoid">github.com/zinvoid</a></p>
+</footer>
+
+<script>
+  (function () {
+    var ua = navigator.userAgent.toLowerCase();
+    var os = ua.indexOf('win') > -1 ? 'windows' : ua.indexOf('mac') > -1 ? 'macos' : 'linux';
+    var el = document.querySelector('[data-platform="' + os + '"]');
+    if (el) { el.classList.add('suggested'); el.textContent = el.textContent + ' — recomendado'; }
+  })();
+</script>
+</body>
+</html>
