@@ -17,7 +17,7 @@ python3 -m http.server 8080
 
 - `index.html` — a página
 - `styles.css` — o estilo
-- `assets/hero.jpg` — arte do topo
+- `assets/hero.webp` — arte do topo
 
 ## Licença
 
